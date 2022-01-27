@@ -9,9 +9,6 @@ license = "Apache-2.0"
 oasis-runtime-sdk = { path = "../../../runtime-sdk" }
 cbor = { version = "0.2.1", package = "oasis-cbor" }
 
-# Modules.
-oasis-runtime-sdk-contracts = { path = "../../../runtime-sdk/modules/contracts" }
-
 # Third party.
 anyhow = "1.0.50"
 thiserror = "1.0"
