@@ -10,11 +10,11 @@ oasis-runtime-sdk-rofl-market = { path = "../runtime-sdk/modules/rofl-market" }
 rofl-proxy = { path = "../rofl-proxy", optional = true }
 
 # Third party.
-anyhow = "1.0.86"
+anyhow = "1.0.100"
 async-trait = "0.1.77"
 base64 = "0.22.1"
 backoff = { version = "0.4", features = ["tokio"] }
-rand = "0.8.5"
+rand = "0.9.2"
 slog = "2.7.0"
 tokio = { version = "1.38", features = [
     "rt",
