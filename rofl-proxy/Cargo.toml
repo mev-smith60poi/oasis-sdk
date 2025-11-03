@@ -9,17 +9,17 @@ cbor = { version = "0.5.1", package = "oasis-cbor" }
 oasis-runtime-sdk = { path = "../runtime-sdk" }
 
 # Third party.
-anyhow = "1.0.86"
+anyhow = "1.0.100"
 backoff = { version = "0.4", features = ["tokio"] }
 base64 = "0.22.1"
 byteorder = "1"
-defguard_wireguard_rs = "0.7.6"
-instant-acme = "0.8.2"
+defguard_wireguard_rs = "0.7.8"
+instant-acme = "0.8.3"
 ptrie = "0.7.2"
-rcgen = "0.14.2"
-rustls = "0.23.27"
+rcgen = "0.14.5"
+rustls = "0.23.34"
 slog = "2.7.0"
-tokio = { version = "1.38", features = [
+tokio = { version = "1.48", features = [
     "rt",
     "rt-multi-thread",
     "sync",
@@ -29,9 +29,9 @@ tokio = { version = "1.38", features = [
     "io-util",
 ] }
 tokio-io-timeout = "1.2.1"
-tokio-rustls = "0.26.2"
-x509-parser = "0.17.0"
-zeroize = "1.8.1"
+tokio-rustls = "0.26.4"
+x509-parser = "0.18.0"
+zeroize = "1.8.2"
 
 # Fuzzing.
 honggfuzz = "0.5"
